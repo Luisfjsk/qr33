@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador QR Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Generador de QR</h1>
+        <input type="text" id="text-input" placeholder="Pega tu enlace aquí...">
+        <button onclick="generateQR()">Generar Código</button>
+        
+        <div id="qrcode-container">
+            <div id="qrcode"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<div id="qrcode-container">
+    <div id="qrcode"></div>
+</div>
+
+<button id="download-btn" onclick="downloadQR()" style="display: none; margin-top: 1rem; background-color: #10b981;">
+    Descargar PNG
+</button>
